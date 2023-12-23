@@ -1,0 +1,1 @@
+Talk Here about the communication protocol: message format, status codes, etc.
