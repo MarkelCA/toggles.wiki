@@ -1,0 +1,1 @@
+Write here about the dependency injection and adapter abstaction vs domain behavior
