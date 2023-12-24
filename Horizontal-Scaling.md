@@ -1,0 +1,1 @@
+Write here about the HAProxy config, load balancing mechanism and message passing between instances through Redis
